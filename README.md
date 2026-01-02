@@ -1,1 +1,7 @@
-# hy_shao-basic_framework_gimbal
+# HY2025哨兵代码（MC02控制板）
+
+使用基于STM32H723的达妙MC02开发板。代码基于跃鹿开源框架。
+
+------
+
+
